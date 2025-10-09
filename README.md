@@ -6,9 +6,7 @@
   <img src="https://img.shields.io/github/repo-size/Hikhuj/demo_flexbox_form" alt="Repo Size" />
   <img src="https://img.shields.io/github/last-commit/Hikhuj/demo_flexbox_form" alt="Last Commit" />
   <img src="https://img.shields.io/github/license/Hikhuj/demo_flexbox_form" alt="License" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=fff" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=fff" alt="CSS3" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Pthon">
+  <img src="https://img.shields.io/badge/python-3670A0?logo=python&logoColor=ffdd54" alt="Pthon">
 </p>
 
 <p align="center">

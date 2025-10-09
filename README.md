@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img width="1044" height="767" alt="Screenshot 2025-09-25 at 11 04 13AM" src="https://github.com/user-attachments/assets/6cbb6e40-9ed5-4ae9-93c2-c218f6bc1534" />
+  <img width="517" height="355" alt="Screenshot 2025-10-09 at 11 46 04 AM" src="https://github.com/user-attachments/assets/50f8d125-ffb8-4420-97f9-32620f92625f" />
 </p>
 
 <p align="center">Author website <a href="">here</a></p>
